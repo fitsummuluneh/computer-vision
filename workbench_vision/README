@@ -1,3 +1,4 @@
 # ROI Inspector
 
 A simple Python and OpenCV script that loads an image, resizes it to `400x400`, and lets you interactively view the original image, a 90-degree rotated version, its dimensions, or cropped sections of each corner through a terminal menu.
+The image is there 'gig'
