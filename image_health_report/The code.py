@@ -1,6 +1,6 @@
 import os
 import cv2
-img = cv2.imread("niga.jpg")
+img = cv2.imread("Original image.jpg")
 img = cv2.resize(img,(600,500))
 light = img[0:500,0:300]
 dark = img[0:500,300:600]
