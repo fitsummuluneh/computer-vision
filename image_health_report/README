@@ -1,3 +1,7 @@
 # Image Statistics Inspector
 
 A Python and OpenCV script that splits a `600x500` image into light and dark halves, lets you preview each side, and prints a diagnostic report comparing their color averages, brightness (mean), detail (standard deviation), and `.jpg` vs. `.png` file sizes.
+
+# Image Diagnostic Report
+
+A Python and OpenCV script that splits a `600x500` image into light and dark halves, lets you preview each side, and prints a diagnostic report measuring color averages, brightness (mean), detail (standard deviation), and `.jpg` vs. `.png` file sizes along with what those numbers mean for robot vision.
